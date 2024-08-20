@@ -125,7 +125,7 @@ All (Gx,Gy) positions are given in grid coordinates. The grid cells are of size 
     Bullet Animation **B**: string
 
 ## Advices
-This list is just a piece of hint on how and in which order to perform the realisation of this game.
+This list is just a piece of hint for me on how and in which order to perform the realisation of this game.
 
     1. Implement the rendering system.
     2. Spawn the player
