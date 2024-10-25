@@ -59,7 +59,6 @@ In its final state, this game must meet the following requirements.
 
 10. Extra:
     - Any special effecti can be added.
-    - A special weapon should be developped.
 
 11. Misc:
     - The 'P' key should pause the game.
