@@ -15,7 +15,7 @@ In its final state, this game must meet the following requirements.
     - The player moves with the following controls: \
     Left: Q key, Right: D key, Jump Z key, Shoot Space key. This last is for an AZERTY keyboard but the implementation should be done in order to have the same physical key for any keyboard configurations, for example "WASD" for an QWERTY keyboard. 
     - The player can move left, move right, or shoot at any time during the game. This mean the player can move right/left or shoot while in the air.
-    - The player can onlu jump if it is currently standig on a tile.
+    - The player can only jump if it is currently standig on a tile.
     - If the jump key is held, the player should not continously jump, but instead should only jump once per button pres. If the player lets go of the jump key mid-jump, it should stat falling back down immediately.
     - Bullets shot by the player travel in the direction the player is facing
     - The player collides with "Tile" entities in the level and can not move through them. The player land on a Tile entity and stand in place if it falls on it from above.
